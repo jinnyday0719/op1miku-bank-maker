@@ -25,7 +25,7 @@
 
 ### Quick start
 
-1. Download `MikuBankMaker.exe` from the [latest release](https://github.com/jinnyday0719/op1miku-bank-maker/releases/latest) and open it.
+1. Download `MikuBankMaker-Windows-x64.zip` from the [latest release](https://github.com/jinnyday0719/op1miku-bank-maker/releases/latest), extract it, then run `MikuBankMaker.exe`.
 2. Next to **VoiceDB folder**, choose **Browse…** and select the `VoiceDB` folder from your Hatsune Miku V4X installation.
 3. Set **Output folder** to the folder where you want to save your bank.
 4. For your first bank, keep the default **SCALE** preset and click **Build MIKU.SCB**. The app saves `MIKU.SCB` in your output folder.
@@ -41,7 +41,9 @@ Click **Add** under **Preset list**, or select an existing preset to edit it. Ea
 | Sequence | Add syllables in the order you want them to repeat. |
 | Random | Add the syllables the synth can choose from on each keypress. |
 
-**Playback RAM** estimates the memory needed to play the bank. **Bank size** estimates the size of the finished `MIKU.SCB` file. The app flags estimates above 5 MB of playback RAM or 40 MB of bank storage. You can still build the bank if either estimate exceeds its target.
+**Playback RAM** estimates the highest memory use across the bank's preset, voice and pitch-range combinations. You can build the bank if the estimate exceeds 5 MB. A combination that needs more memory than the synth can allocate may fail to load on the OP-1.
+
+**Bank size** estimates the size of the finished `MIKU.SCB`. The app warns above 40 MB and still lets you build. Miku TX 1.6.0 can transfer larger banks when the OP-1 has enough free storage.
 
 ### Edit an existing bank
 
