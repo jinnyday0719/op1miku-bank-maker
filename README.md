@@ -21,6 +21,8 @@
 > **Miku Bank Maker does not include the original Hatsune Miku V4X voice database or a prebuilt voice bank.**
 > To build a bank, you must supply your own voice library and have the permissions required to convert it and to use or distribute the resulting bank.
 
+![Miku Bank Maker with the SCALE preset, Original voice and C4+C5 range selected](media/bank-maker-en.png)
+
 ### License
 
 See the [license](LICENSE) for terms of use, warranty and liability.
