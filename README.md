@@ -43,7 +43,7 @@ Click **Add** under **Preset list**, or select an existing preset to edit it. Ea
 
 **Playback RAM** estimates the highest memory use across the bank's preset, voice and pitch-range combinations. You can build the bank if the estimate exceeds 5 MB. A combination that needs more memory than the synth can allocate may fail to load on the OP-1.
 
-**Bank size** estimates the size of the finished `MIKU.SCB`. The app warns above 40 MB and still lets you build. Miku TX 1.6.0 can transfer larger banks when the OP-1 has enough free storage.
+**Bank size** estimates the size of the finished `MIKU.SCB`. The app warns above 40 MB and still lets you build. Miku TX 1.6.0 can transfer larger banks when the OP-1 has enough free storage. Check the free space on your OP-1 and choose presets, voices, and pitch ranges that fit.
 
 ### Edit an existing bank
 
