@@ -17,6 +17,10 @@
 
 <p align="center">A Windows app by <a href="https://github.com/jinnyday0719">jinnyday0719</a>.</p>
 
+> [!IMPORTANT]
+> **Miku Bank Maker does not include the original Hatsune Miku V4X voice database or a prebuilt voice bank.**
+> To build a bank, you must supply your own voice library and have the permissions required to convert it and to use or distribute the resulting bank.
+
 ### License
 
-You are responsible for obtaining the permissions needed to use your voice library with Miku Bank Maker and to use or distribute the banks you create. See the [license](LICENSE) for terms of use, warranty and liability.
+See the [license](LICENSE) for terms of use, warranty and liability.
