@@ -23,6 +23,30 @@
 
 ![Miku Bank Maker with the SCALE preset, Original voice and C4+C5 range selected](media/bank-maker-en.png)
 
+### Quick start
+
+1. Download `MikuBankMaker.exe` from the [latest release](https://github.com/jinnyday0719/op1miku-bank-maker/releases/latest) and open it.
+2. Next to **VoiceDB folder**, choose **Browse…** and select the `VoiceDB` folder from your Hatsune Miku V4X installation.
+3. Set **Output folder** to the folder where you want to save your bank.
+4. For your first bank, keep the default **SCALE** preset and click **Build MIKU.SCB**. The app saves `MIKU.SCB` in your output folder.
+
+### Customize presets
+
+Click **Add** under **Preset list**, or select an existing preset to edit it. Each preset has its own **Playback mode**, **Voices** and pitch range (`C4`, `C5` or `C4+C5`).
+
+| Playback mode | What to configure |
+| --- | --- |
+| Scale | Use the built-in solfège syllables assigned to the keys. |
+| Fixed | Choose one syllable for all keys. |
+| Sequence | Add syllables in the order you want them to repeat. |
+| Random | Add the syllables the synth can choose from on each keypress. |
+
+**Playback RAM** estimates the memory needed to play the bank. **Bank size** estimates the size of the finished `MIKU.SCB` file. The app flags estimates above 5 MB of playback RAM or 40 MB of bank storage. You can still build the bank if either estimate exceeds its target.
+
+### Edit an existing bank
+
+Click **Load bank…** and select an existing `MIKU.SCB` to load its preset settings. Make your changes, then click **Build MIKU.SCB**. To keep the original file, choose a different **Output folder** before building.
+
 ### License
 
 See the [license](LICENSE) for terms of use, warranty and liability.
