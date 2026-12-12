@@ -41,6 +41,8 @@ Click **Add** under **Preset list**, or select an existing preset to edit it. Ea
 | Sequence | Add syllables in the order you want them to repeat. |
 | Random | Add the syllables the synth can choose from on each keypress. |
 
+**Dark voice.** To use か (ka), て (te), と (to) or め (me), build the bank with Miku Bank Maker 1.0.1 and update the [Miku synth](https://github.com/jinnyday0719/op1miku/releases/tag/v1.6.1) to 1.6.1 before playing it.
+
 **Playback RAM** estimates the highest memory use across the bank's preset, voice and pitch-range combinations. You can build the bank if the estimate exceeds 5 MB. A combination that needs more memory than the synth can allocate may fail to load on the OP-1.
 
 **Bank size** estimates the size of the finished `MIKU.SCB`. The app warns above 40 MB and still lets you build. Miku TX 1.6.0 can transfer larger banks when the OP-1 has enough free storage. Check the free space on your OP-1 and choose presets, voices, and pitch ranges that fit.
